@@ -6,7 +6,7 @@ if(n%2===0){
 }
 if (n > 0){
     for(let i = 1;i<=n;i++){
-        console.log(`Các số từ 1 đến ${n} là :${n[i]}`); 
+        console.log(`Các số từ 1 đến ${n} là :i`); 
     }
 } else if(n<=0){
     console.log(`Giá trị ${n} không hợp lệ để tạo dãy số:`);
